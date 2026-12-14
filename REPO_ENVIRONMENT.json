@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "languages": [
+    {
+      "name": "python",
+      "package_manager": "pip",
+      "markers": [
+        "requirements_versions.txt",
+        "requirements_docker.txt",
+        "environment.yaml"
+      ],
+      "version_constraint": ">=3.10"
+    }
+  ],
+  "generated": {
+    "by": "repo-env-scan/v1",
+    "at": "2026-12-15",
+    "evidence": [
+      "requirements_versions.txt",
+      "launch.py"
+    ]
+  }
+}
