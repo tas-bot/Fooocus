@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "long_term": {
+    "summary": "Maintain offline, open-source SDXL image generation in limited LTS.",
+    "source": "docs/GOAL_LONG_TERM.md",
+    "source_hash": "git-blob:ee23aded89dcdadf3db16bc52212e12c181cde7b",
+    "updated_at": "2026-12-21"
+  },
+  "short_term": {
+    "summary": "Blocked pending a concrete reproducible bug and verifiable product acceptance criteria.",
+    "source": "docs/GOAL.md",
+    "source_hash": "git-blob:356cbbe5d8962ec617d08a2d17251e1d8f6d42a2",
+    "updated_at": "2026-12-21",
+    "status": "blocked"
+  },
+  "verified_at": "2026-12-21T19:31:46+00:00"
+}
