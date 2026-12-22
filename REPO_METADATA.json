@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "long_term": {
+    "summary": "Maintain Fooocus as an offline, open-source SDXL image generator in limited LTS, fixing demonstrated bugs only.",
+    "source": "docs/GOAL_LONG_TERM.md",
+    "source_hash": "git-blob:aceeab8c603d387b3e3ed919d7399d0f097d3627",
+    "updated_at": "2026-12-22"
+  },
+  "short_term": {
+    "summary": "Blocked pending a bounded report of a reproducible existing-functionality defect and verifiable acceptance criteria.",
+    "source": "docs/GOAL.md",
+    "source_hash": "git-blob:39af1c4ef35c7206832d4a54bb2311b7ccb0d2d4",
+    "updated_at": "2026-12-22",
+    "status": "blocked"
+  },
+  "verified_at": "2026-12-22T22:46:42+00:00"
+}
